@@ -14,6 +14,18 @@
       "descriptions": { "en": "The video player of the Fexarium family" }
     },
     {
+      "id": "luminifex",
+      "repository": "israelazt/luminifex",
+      "description": "Mira tu capturadora sin retraso, graba, guarda clips y transmite",
+      "descriptions": { "en": "Watch your capture card with no delay, record, save clips and go live" }
+    },
+    {
+      "id": "dictifex",
+      "repository": "israelazt/dictifex",
+      "description": "Graba tu voz, limpia el ruido y deja el volumen listo para publicar",
+      "descriptions": { "en": "Records your voice, removes the noise and leaves the volume ready to publish" }
+    },
+    {
       "id": "fexarium",
       "repository": "israelazt/fexarium",
       "description": "Instala y actualiza las apps de la familia Fexarium",

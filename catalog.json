@@ -3,31 +3,31 @@
   "apps": [
     {
       "id": "purifex",
-      "repository": "israelazt/purifex",
+      "repository": "israeldeldesierto/purifex",
       "description": "Desinstala apps sin dejar restos y enseña qué ocupa tu disco",
       "descriptions": { "en": "Uninstalls apps without leftovers and shows what fills your disk" }
     },
     {
       "id": "spectrifex",
-      "repository": "israelazt/spectrifex",
+      "repository": "israeldeldesierto/spectrifex",
       "description": "El reproductor de video de la familia Fexarium",
       "descriptions": { "en": "The video player of the Fexarium family" }
     },
     {
       "id": "luminifex",
-      "repository": "israelazt/luminifex",
+      "repository": "israeldeldesierto/luminifex",
       "description": "Mira tu capturadora sin retraso, graba, guarda clips y transmite",
       "descriptions": { "en": "Watch your capture card with no delay, record, save clips and go live" }
     },
     {
       "id": "dictifex",
-      "repository": "israelazt/dictifex",
+      "repository": "israeldeldesierto/dictifex",
       "description": "Graba tu voz, limpia el ruido y deja el volumen listo para publicar",
       "descriptions": { "en": "Records your voice, removes the noise and leaves the volume ready to publish" }
     },
     {
       "id": "fexarium",
-      "repository": "israelazt/fexarium",
+      "repository": "israeldeldesierto/fexarium",
       "description": "Instala y actualiza las apps de la familia Fexarium",
       "descriptions": { "en": "Installs and updates the apps of the Fexarium family" }
     }

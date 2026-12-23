@@ -68,11 +68,11 @@ try {
     Assert (-not (Test-Path (Join-Path $box 'root\apps\spectrifex'))) 'nor the folder of the app'
 
     $before = Get-Tree $box
-    $null = Step 'install israelazt/purifex' 1 '--yes'
-    $null = Step 'install israelazt/purifex --yes' 1 'no tiene versiones publicadas'
+    $null = Step 'install israeldeldesierto/purifex' 1 '--yes'
+    $null = Step 'install israeldeldesierto/purifex --yes' 1 'no tiene versiones publicadas'
     Assert ((Get-Tree $box) -ceq $before) 'nothing changed'
 
-    $null = Step 'install israelazt/spectrifex@0.0.1' 0 'instalada'
+    $null = Step 'install israeldeldesierto/spectrifex@0.0.1' 0 'instalada'
     $null = Step 'uninstall spectrifex' 0 'desinstalada'
     $null = Step 'language en' 0 'Language: English'
     $null = Step 'list' 0 'No apps are installed'

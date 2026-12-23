@@ -13,7 +13,7 @@ It goes at the root of the repository, and inside the zip. This is Spectrifex's:
   "name": "Spectrifex",
   "description": "El reproductor de vídeo de la familia Fexarium",
   "version": "0.0.1",
-  "repository": "israelazt/spectrifex",
+  "repository": "israeldeldesierto/spectrifex",
   "license": "MIT",
   "targets": {
     "windows-x86_64": {

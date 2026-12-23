@@ -116,7 +116,9 @@ mod tests {
     fn an_app_is_found_by_id_or_by_repository() {
         let catalog = Catalog::parse(OWN).unwrap();
         assert!(catalog.find("spectrifex").is_some() && catalog.find("Spectrifex").is_none());
-        let by_repo = catalog.find_repository("IsraelAZT/Spectrifex").unwrap();
+        let by_repo = catalog
+            .find_repository("IsraelDelDesierto/Spectrifex")
+            .unwrap();
         assert_eq!(by_repo.id, "spectrifex");
     }
 

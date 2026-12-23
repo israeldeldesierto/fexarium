@@ -17,7 +17,8 @@ pub mod urls {
     const GITHUB: &str = "https://github.com";
     const RAW: &str = "https://raw.githubusercontent.com";
     /// Where the catalog of the family is published.
-    const CATALOG: &str = "https://raw.githubusercontent.com/israelazt/fexarium/main/catalog.json";
+    const CATALOG: &str =
+        "https://raw.githubusercontent.com/israeldeldesierto/fexarium/main/catalog.json";
 
     pub fn latest(repository: &str) -> String {
         format!("{GITHUB}/{repository}/releases/latest")
@@ -122,7 +123,7 @@ fn digest(hex: &str) -> Option<[u8; 32]> {
 mod tests {
     use super::*;
 
-    const REPO: &str = "israelazt/spectrifex";
+    const REPO: &str = "israeldeldesierto/spectrifex";
     const ZIP: &str = "spectrifex-0.0.1-windows-x86_64.zip";
     const HEX: &str = "0c9b096a56557f8cacc16e235b9e916adc287a81e7dd23891256a300987b2d2c";
 
@@ -166,7 +167,7 @@ mod tests {
 
     #[test]
     fn a_repo_without_releases_says_so() {
-        let location = "https://github.com/IsraelAZT/Spectrifex/releases";
+        let location = "https://github.com/IsraelDelDesierto/Spectrifex/releases";
         assert_eq!(tag_from_latest(REPO, location), Ok(None));
     }
 

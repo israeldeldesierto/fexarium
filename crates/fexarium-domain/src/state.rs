@@ -209,7 +209,7 @@ mod tests {
   "apps": [
     {
       "id": "spectrifex",
-      "repository": "israelazt/spectrifex",
+      "repository": "israeldeldesierto/spectrifex",
       "from_catalog": true,
       "version": "0.0.1",
       "previous": null,
@@ -226,7 +226,7 @@ mod tests {
         "name": "Spectrifex",
         "description": "d",
         "version": "0.0.1",
-        "repository": "israelazt/spectrifex",
+        "repository": "israeldeldesierto/spectrifex",
         "license": "MIT",
         "targets": {
           "windows-x86_64": {

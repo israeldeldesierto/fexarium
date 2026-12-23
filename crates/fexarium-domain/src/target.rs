@@ -59,10 +59,10 @@ mod tests {
         assert_eq!(app.version, None);
         let pinned = Target::parse("spectrifex@0.0.1").unwrap();
         assert_eq!(pinned.version, Some(Version::new(0, 0, 1)));
-        let repo = Target::parse("israelazt/spectrifex@0.0.1").unwrap();
-        assert_eq!(repo.source.to_string(), "israelazt/spectrifex");
+        let repo = Target::parse("israeldeldesierto/spectrifex@0.0.1").unwrap();
+        assert_eq!(repo.source.to_string(), "israeldeldesierto/spectrifex");
         assert!(matches!(repo.source, Source::Repo { .. }));
-        assert!(Target::parse("israelazt/spectrifex").is_ok());
+        assert!(Target::parse("israeldeldesierto/spectrifex").is_ok());
     }
 
     #[test]

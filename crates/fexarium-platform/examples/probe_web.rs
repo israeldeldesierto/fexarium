@@ -32,10 +32,10 @@ mod probe {
 
     const BLOCK: usize = 64 * 1024;
     const REPOS: [&str; 3] = ["spectrifex", "purifex", "nope-xyz"];
-    const BASE: &str = "https://github.com/israelazt/spectrifex/releases/download/v0.0.1";
+    const BASE: &str = "https://github.com/israeldeldesierto/spectrifex/releases/download/v0.0.1";
     const ZIP: &str = "spectrifex-0.0.1-windows-x86_64.zip";
     const MANIFEST: &str =
-        "https://raw.githubusercontent.com/israelazt/spectrifex/v0.0.1/fexarium.json";
+        "https://raw.githubusercontent.com/israeldeldesierto/spectrifex/v0.0.1/fexarium.json";
 
     /// A WinHTTP handle (session, connection or request), closed once.
     struct Handle(*mut c_void);
@@ -266,7 +266,7 @@ mod probe {
 
     fn redirects(session: &Handle) -> Result<(), String> {
         for repo in REPOS {
-            let url = format!("https://github.com/israelazt/{repo}/releases/latest");
+            let url = format!("https://github.com/israeldeldesierto/{repo}/releases/latest");
             let started = Instant::now();
             let answer = send(session, &url, false)?;
             let blocked = started.elapsed().as_millis();

@@ -1,5 +1,5 @@
 # Installs Fexarium for the current user, without administrator:
-#   irm https://raw.githubusercontent.com/israelazt/fexarium/main/install.ps1 | iex
+#   irm https://raw.githubusercontent.com/israeldeldesierto/fexarium/main/install.ps1 | iex
 # It downloads the latest release, checks its sha256 and runs `fexarium self install`.
 # The file stays ASCII: Windows PowerShell would misread an accent written here.
 param(
@@ -8,7 +8,7 @@ param(
 )
 $ErrorActionPreference = 'Stop'
 $ProgressPreference = 'SilentlyContinue'
-$repository = 'israelazt/fexarium'
+$repository = 'israeldeldesierto/fexarium'
 # The same rule as the program: Spanish for a Spanish Windows, English for the rest.
 $spanish = (Get-Culture).Name -like 'es*'
 function Say([string]$es, [string]$en) { if ($spanish) { $es } else { $en } }

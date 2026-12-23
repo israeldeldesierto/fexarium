@@ -205,7 +205,9 @@ mod tests {
 
     #[test]
     fn a_repository_is_an_owner_and_a_name() {
-        assert!(is_valid_repository("israelazt/spectrifex") && is_valid_repository("A.b_c/d-e"));
+        assert!(
+            is_valid_repository("israeldeldesierto/spectrifex") && is_valid_repository("A.b_c/d-e")
+        );
         for bad in [
             "a", "a/", "/b", "a/b/c", "a/..", "../b", "a b/c", "a/b?x", "./b",
         ] {

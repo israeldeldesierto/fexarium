@@ -1,6 +1,6 @@
 # Fexarium
 
-[![Rust](https://github.com/israelazt/fexarium/actions/workflows/rust.yml/badge.svg)](https://github.com/israelazt/fexarium/actions/workflows/rust.yml)
+[![Rust](https://github.com/israeldeldesierto/fexarium/actions/workflows/rust.yml/badge.svg)](https://github.com/israeldeldesierto/fexarium/actions/workflows/rust.yml)
 [![License: MIT](https://img.shields.io/badge/license-MIT-blue.svg)](LICENSE)
 
 One command to install, update, roll back and remove the Fexarium family of apps on Windows, straight from GitHub Releases.
@@ -16,7 +16,7 @@ One command to install, update, roll back and remove the Fexarium family of apps
 In PowerShell:
 
 ```powershell
-irm https://raw.githubusercontent.com/israelazt/fexarium/main/install.ps1 | iex
+irm https://raw.githubusercontent.com/israeldeldesierto/fexarium/main/install.ps1 | iex
 ```
 
 This downloads the latest release, checks its SHA-256 and installs it for your user. Then open a new terminal. You need Windows 10 version 2004 (build 19041) or later. You can [read the script](install.ps1) before running it.

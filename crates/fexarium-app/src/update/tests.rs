@@ -169,7 +169,7 @@ fn an_old_version_that_no_longer_answers_is_not_activated() {
 
 fn cli(version: &str) -> (Fixture, Vec<(String, Vec<u8>)>) {
     let mut fixture = Fixture::new("fexarium", version);
-    fixture.repository = "israelazt/fexarium".into();
+    fixture.repository = "israeldeldesierto/fexarium".into();
     fixture.shortcuts.clear();
     fixture.subsystem = 3;
     let mut files = fixture.files();

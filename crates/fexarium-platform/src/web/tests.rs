@@ -104,7 +104,7 @@ fn nobody_listening_is_said_as_being_offline() {
 #[test]
 #[ignore = "asks the real GitHub"]
 fn real_github_latest_of_spectrifex() {
-    let url = fexarium_domain::release::urls::latest("israelazt/spectrifex");
+    let url = fexarium_domain::release::urls::latest("israeldeldesierto/spectrifex");
     let Redirect::To(location) = web().redirect_of(&url).unwrap() else {
         panic!("no redirect");
     };

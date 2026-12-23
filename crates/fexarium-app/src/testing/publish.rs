@@ -118,7 +118,7 @@ impl Rig {
 
 /// The catalog the pretend web publishes.
 pub fn catalog_page() -> Vec<u8> {
-    let apps: Vec<Value> = [("app", "o/app"), ("other", "o/other"), ("fexarium", "israelazt/fexarium")]
+    let apps: Vec<Value> = [("app", "o/app"), ("other", "o/other"), ("fexarium", "israeldeldesierto/fexarium")]
         .iter()
         .map(|(id, repository)| json!({ "id": id, "repository": repository, "description": format!("La app {id}") }))
         .collect();
